@@ -1,7 +1,7 @@
 ### # Welcome to the parts-list wiki!
 **Add stuff you see fit**!!
 
-![](https://s-media-cache-ak0.pinimg.com/736x/5a/ea/b7/5aeab75a370ff60cefd741ea54925308.jpg = 250x250)
+![](https://s-media-cache-ak0.pinimg.com/736x/5a/ea/b7/5aeab75a370ff60cefd741ea54925308.jpg)
 
 # Microcontrollers
 * MC - Adafruit ARDX Starter Kits - 5 (5) 
